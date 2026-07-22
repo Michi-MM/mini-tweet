@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>mini-tweet</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="app-header">
+  <h1>mini-tweet</h1>
+  <button id="logout-btn" class="hidden">ログアウト</button>
+</header>
+
+<main>
+  <!-- 認証前 -->
+  <section id="auth-view">
+    <form id="auth-form" class="card">
+      <h2 id="auth-title">ログイン</h2>
+      <label>
+        ユーザー名(新規登録時のみ)
+        <input type="text" id="username" placeholder="例: michi" autocomplete="username" />
+      </label>
+      <label>
+        メールアドレス
+        <input type="email" id="email" required autocomplete="email" />
+      </label>
+      <label>
+        パスワード
+        <input type="password" id="password" required minlength="6" autocomplete="current-password" />
+      </label>
+      <button type="submit" id="auth-submit">ログイン</button>
+      <p class="switch-mode">
+        アカウントをお持ちでないですか?
+        <a href="#" id="toggle-mode">新規登録はこちら</a>
+      </p>
+      <p id="auth-error" class="error"></p>
+    </form>
+  </section>
+
+  <!-- 認証後 -->
+  <section id="app-view" class="hidden">
+    <form id="post-form" class="card">
+      <textarea id="post-content" maxlength="280" placeholder="いまどうしてる?" required></textarea>
+      <div class="post-actions">
+        <span id="char-count">280</span>
+        <button type="submit">つぶやく</button>
+      </div>
+      <p id="post-error" class="error"></p>
+    </form>
+
+    <ul id="timeline"></ul>
+  </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
