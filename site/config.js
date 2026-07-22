@@ -9,6 +9,6 @@
 //
 // Never put the "service_role" key or a database password here or
 // anywhere in this repo — those bypass Row Level Security entirely.
-export const SUPABASE_URL = "https://ojteemmsysmcmjndymfl.supabase.co";
-export const SUPABASE_ANON_KEY =
+const SUPABASE_URL = "https://ojteemmsysmcmjndymfl.supabase.co";
+const SUPABASE_ANON_KEY =
   "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9qdGVlbW1zeXNtY21qbmR5bWZsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ2OTkyMDEsImV4cCI6MjEwMDI3NTIwMX0.VXINpwJNQcuAcz_kOtPmPokZWUCZmJh9jvxRNiENRCg";
